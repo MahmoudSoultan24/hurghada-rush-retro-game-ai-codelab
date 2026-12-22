@@ -148,4 +148,4 @@
 
 ---
 
-تم إعداد هذا الدليل لورشة **Retro Game AI** — **GDG Hurghada**.
+تم إعداد هذا الدليل لورشة **Retro Game AI** — **GDG Hurghada2026**.
